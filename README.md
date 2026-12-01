@@ -2,7 +2,7 @@
 
 O Erlang C supõe atendimento exponencial, nenhum abandono e agentes 100% disponíveis. Este projeto mede **quanto isso erra numa operação real** e calibra um modelo melhor. Usa **65 mil ligações reais** do horário de pico (dias úteis, 10h às 12h) de um call center bancário em 1999.
 
-Os dados vêm do [wfm-databricks-pipeline](../wfm-databricks-pipeline), em `data/chamadas_pico.csv` e `data/demanda_intervalo.csv`. A fonte é o Technion SEE Lab, *Anonymous Bank*.
+Os dados vêm do [wfm-databricks-pipeline](https://github.com/Matheus0ecko/wfm-databricks-pipeline), em `data/chamadas_pico.csv` e `data/demanda_intervalo.csv`. A fonte é o Technion SEE Lab, *Anonymous Bank*.
 
 ## O que os dados mostram
 
